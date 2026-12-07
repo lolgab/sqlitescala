@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Test dependencies of sqlitescala: sql.js for the sqlitescala-sqljs tests.",
+  "devDependencies": {
+    "sql.js": "1.17.0"
+  }
+}
